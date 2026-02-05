@@ -1,1 +1,2 @@
 # odin-recipes
+In this project, I will be creating a recipe website where i will using the html skills. I will also use the git basic skills which will be important for future use and purposes for this project.
